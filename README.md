@@ -23,20 +23,6 @@ JavaScript
 Deployment
 Vercel
 
-⚙️ Installation & Setup
-Clone the repository
-git clone https://github.com/SouvikPachal2004/golfgive.git
-Navigate to project folder
-cd golfgive
-Open frontend
-Open index.html in your browser
-OR
-Use Live Server in VS Code
-🌍 Deployment
-
-The project is deployed using Vercel:
-👉 https://golfgive-frontend.vercel.app/index.html
-
 📸 Screenshots
 
 <img width="1915" height="973" alt="image" src="https://github.com/user-attachments/assets/2dd4d2d4-26e8-40e5-b656-ae17631f146b" />
