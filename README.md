@@ -22,17 +22,7 @@ CSS
 JavaScript
 Deployment
 Vercel
-📂 Project Structure
-golfgive/
-│── frontend/
-│   ├── index.html
-│   ├── css/
-│   ├── js/
-│   ├── assets/
-│
-│── backend/ (if applicable)
-│
-│── README.md
+
 ⚙️ Installation & Setup
 Clone the repository
 git clone https://github.com/SouvikPachal2004/golfgive.git
